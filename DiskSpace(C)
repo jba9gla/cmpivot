@@ -1,0 +1,4 @@
+LogicalDisk
+| where DriveType == 3 and Name == 'C:'
+| project Device, Name, Size, FreeSpace
+| order by Device asc
